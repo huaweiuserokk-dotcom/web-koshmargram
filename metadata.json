@@ -1,0 +1,6 @@
+{
+  "name": "KoshmarGram",
+  "description": "Стартовый экран авторизации веб-мессенджера KoshmarGram",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
